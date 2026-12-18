@@ -3,6 +3,15 @@
     {
       "alg": "ES256",
       "crv": "P-256",
+      "kid": "8Od9ebFojIsYoUbvUZU9WUbCWoq9yfpM",
+      "kty": "EC",
+      "use": "sig",
+      "x": "fW8vbm9kcQOZcigXZN-TQxJOMvjmVfx4wHGc5i29yqQ",
+      "y": "RK5TZCawCszaiTxw-yn0i5XLKEDIJQ2jEwZSvArUer0"
+    },
+    {
+      "alg": "ES256",
+      "crv": "P-256",
       "kid": "T1foFHkBIFFwzSod06iQhack7VF9eLpl",
       "kty": "EC",
       "use": "sig",
