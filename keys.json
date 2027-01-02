@@ -17,15 +17,6 @@
       "use": "sig",
       "x": "gCPfHFBy0JlzdmVTp-P_hJN5fFseFlRx79d02GkY_xg",
       "y": "nCdn8HVMyl0iTAQ7I9BaHHzyb1GFl05mkhiUwcyQpJI"
-    },
-    {
-      "alg": "ES256",
-      "crv": "P-256",
-      "kid": "tKzzFsAX4J9fjxgUpIMJ0TVhJM9i6JVA",
-      "kty": "EC",
-      "use": "sig",
-      "x": "7KOWWZndc9W4a05qywQHvbuUZctzl5cRvLuMLn0WTd4",
-      "y": "q7UxIGGSAYPrSK9sbiOWlM64jNamVHfjBjQnb4Ftc-4"
     }
   ]
 }
